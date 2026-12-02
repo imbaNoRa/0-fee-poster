@@ -4,3 +4,8 @@
 @media(max-width:680px){header{padding:0 16px;height:64px}.workspace{display:flex;flex-direction:column;padding:16px 12px}.panel{order:2}.preview{order:1}.preview-top{padding-bottom:12px}.canvas-wrap{min-height:0;padding:12px}.canvas-scale{width:min(100%,70vw)}.preview-bottom{padding:8px 3px 14px}.local{display:none}}
 canvas#poster{display:block;width:100%;height:100%;}
 .select-wrap{position:relative}.select-wrap select{width:100%;min-width:0;cursor:pointer;padding-right:22px}.select-wrap::after{content:'⌄';position:absolute;right:10px;top:7px;pointer-events:none;color:#999daa;font-size:14px}
+
+@font-face{font-family:"MEXC Brand";font-style:normal;font-weight:400;src:url("./fonts/MEXCBrand-Regular.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"MEXC Brand";font-style:normal;font-weight:500;src:url("./fonts/MEXCBrand-Medium.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"MEXC Brand";font-style:normal;font-weight:600;src:url("./fonts/MEXCBrand-SemiBold.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"MEXC Brand";font-style:normal;font-weight:700;src:url("./fonts/MEXCBrand-Bold.ttf") format("truetype");font-display:swap}
